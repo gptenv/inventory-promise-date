@@ -1,0 +1,39 @@
+{
+  "request": {
+    "on_hand": 8,
+    "requested_units": 6,
+    "events": [
+      {
+        "day": 3,
+        "receipts": 0,
+        "commitments": 5
+      },
+      {
+        "day": 5,
+        "receipts": 7,
+        "commitments": 0
+      }
+    ]
+  },
+  "result": {
+    "promise_day": 5,
+    "guaranteed_units": 10,
+    "schedule": [
+      {
+        "day": 0,
+        "balance": 8,
+        "guaranteed_units": 3
+      },
+      {
+        "day": 3,
+        "balance": 3,
+        "guaranteed_units": 3
+      },
+      {
+        "day": 5,
+        "balance": 10,
+        "guaranteed_units": 10
+      }
+    ]
+  }
+}

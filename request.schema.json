@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "on_hand": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100000000
+    },
+    "requested_units": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000000
+    },
+    "events": {
+      "maxItems": 300,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "day": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3660
+          },
+          "receipts": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000000
+          },
+          "commitments": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000000
+          }
+        },
+        "required": [
+          "day",
+          "receipts",
+          "commitments"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "on_hand",
+    "requested_units",
+    "events"
+  ],
+  "additionalProperties": false
+}
